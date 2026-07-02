@@ -13,10 +13,10 @@ return new class extends Migration
     {
         Schema::create('trips', function (Blueprint $table) {
             $table->id();
-            $table->string('title');
-            $table->text('description');
+            $table->string('name');
+            $table->text('location');
             $table->decimal('price', 8, 2);
-            $table->string('image')->nullable();
+            $table->date('date');
             $table->timestamps();
         });
     }
